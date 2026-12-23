@@ -106,24 +106,24 @@ Screenshots
 
 Home Page
 
-"Home Page" (screenshots/home_page.jpeg)
+![Home Page](screenshots/home_page.jpeg)
 
 Training Programs
 
-"Training Programs" (screenshots/training_programs.jpeg)
+![Training Programs](screenshots/training_programs.jpeg)
 
 Admin Dashboard
 
-"Admin Dashboard" (screenshots/dashboard_view.jpeg)
+![Admin Dashboard](screenshots/dashboard_view.jpeg)
 
 Programs Management
 
-"Programs Management" (screenshots/program_management.jpeg)
+![Programs Management](screenshots/program_management.jpeg)
 
-Sittigns Page
+Settings Page
 
-"Sittigns Page" (screenshots/settings_page.jpeg)
+![Settings Page](screenshots/settings_page.jpeg)
 
 Contact Section
 
-"Contact Section" (screenshots/contact-footer.jpeg)
+![Contact Section](screenshots/contact-footer.jpeg)
