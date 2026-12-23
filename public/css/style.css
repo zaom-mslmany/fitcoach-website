@@ -1,0 +1,1158 @@
+/* =================================
+   GENERAL
+================================= */
+
+body {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    padding: 22px 0;
+    background: #101010;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.navbar-brand span,
+.hero h1 span {
+    color: #ff6b00;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-left: 22px;
+}
+
+.nav-link:hover {
+    color: #ff6b00 !important;
+}
+
+.navbar-toggler {
+    border-color: #ff6b00;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 0, 0.25);
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+    background: #101010;
+    color: #fff;
+}
+
+.hero-subtitle {
+    color: #ff6b00;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: 65px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero-text {
+    color: #aaa;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 450px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 18px;
+    display: block;
+}
+
+.btn-orange {
+    background: #ff6b00;
+    color: #fff;
+    padding: 13px 25px;
+    font-weight: bold;
+}
+
+.btn-orange:hover {
+    background: #e65f00;
+    color: #fff;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about-section {
+    padding: 100px 0;
+    background: #181818;
+}
+
+.about-image-wrapper {
+    position: relative;
+    padding: 12px;
+    border: 2px solid #ff6b00;
+    border-radius: 15px;
+}
+
+.about-image {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.section-subtitle {
+    color: #ff6b00;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    color: #ff6b00;
+}
+
+.about-text {
+    color: #aaa;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.about-number {
+    color: #ff6b00;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.about-label {
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* =================================
+   TRAINING PROGRAMS
+================================= */
+
+.programs-section {
+    padding: 100px 0;
+    background: #101010;
+}
+
+.programs-description {
+    color: #999;
+    margin-top: 15px;
+}
+
+.program-card {
+    background: #1b1b1b;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s ease;
+    border: 1px solid #292929;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    border-color: #ff6b00;
+}
+
+.program-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.program-content {
+    padding: 25px;
+}
+
+.program-tag {
+    color: #ff6b00;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.program-content h3 {
+    font-size: 23px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.program-content p {
+    color: #aaa;
+    line-height: 1.8;
+    min-height: 85px;
+}
+
+.program-link {
+    color: #ff6b00;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.program-link:hover {
+    color: #fff;
+}
+
+/* =================================
+   WORKOUT VIDEOS
+================================= */
+
+.videos-section {
+    padding: 100px 0;
+    background: #181818;
+}
+
+.videos-description {
+    color: #999;
+    max-width: 600px;
+    margin: 15px auto 0;
+    line-height: 1.8;
+}
+
+.video-card {
+    background: #222;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #303030;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+}
+
+.video-thumbnail {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+}
+
+.video-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.video-card:hover .video-thumbnail img {
+    transform: scale(1.08);
+}
+
+.video-duration {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff6b00;
+    color: white;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-icon {
+    width: 55px;
+    height: 55px;
+    background: #ff6b00;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    padding-left: 4px;
+}
+
+.video-content {
+    padding: 25px;
+}
+
+.video-content h4 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.video-content p {
+    color: #aaa;
+    line-height: 1.7;
+    min-height: 55px;
+}
+
+.video-status {
+    color: #ff6b00;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* =================================
+   WHY CHOOSE ME
+================================= */
+
+.why-section {
+    padding: 100px 0;
+    background: #101010;
+}
+
+.why-description {
+    color: #999;
+    max-width: 600px;
+    margin: 15px auto 0;
+    line-height: 1.8;
+}
+
+.why-card {
+    background: #1b1b1b;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border: 1px solid #292929;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+}
+
+.why-icon {
+    font-size: 35px;
+    font-weight: 900;
+    color: #ff6b00;
+    margin-bottom: 25px;
+}
+
+.why-card h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.why-card p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* =================================
+   CONTACT
+================================= */
+
+.contact-section {
+    padding: 100px 0;
+    background: #181818;
+}
+
+.contact-description {
+    color: #aaa;
+    font-size: 17px;
+    margin: 20px auto 30px;
+    max-width: 550px;
+    line-height: 1.8;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: #ff6b00;
+    color: #fff;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #e65f00;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background: #101010;
+    padding: 60px 0 20px;
+    border-top: 1px solid #292929;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.footer-logo span {
+    color: #ff6b00;
+}
+
+.footer-description {
+    color: #999;
+    max-width: 450px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff6b00;
+}
+
+.footer-bottom {
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =================================
+   LOGIN CARD
+================================= */
+
+.login-card {
+    background: #1a1a1a;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+    border: 1px solid #333;
+}
+
+.login-card h2,
+.login-card h4 {
+    color: #fff;
+}
+
+.login-card h2 span {
+    color: #ff6b00;
+}
+
+.login-card .form-label {
+    color: #ddd;
+}
+
+.login-card .form-control {
+    background: #101010;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 12px;
+}
+
+.login-card .form-control:focus {
+    border-color: #ff6b00;
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 0, 0.2);
+}
+
+/* =================================
+   ADMIN DASHBOARD
+================================= */
+
+.admin-body {
+    background: #101010;
+    color: #fff;
+}
+
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 250px;
+    background: #181818;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-logo {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.admin-logo span {
+    color: #ff6b00;
+}
+
+.admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-nav-link {
+    color: #bbb;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.admin-nav-link:hover {
+    background: #292929;
+    color: #ff6b00;
+}
+
+.admin-sidebar-footer {
+    margin-top: auto;
+}
+
+.admin-logout-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6b00;
+    color: #fff;
+    font-weight: bold;
+}
+
+.admin-main {
+    flex: 1;
+}
+
+.admin-header {
+    min-height: 80px;
+    background: #181818;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+}
+
+.admin-header h5 {
+    margin: 0;
+}
+
+.admin-header span {
+    color: #bbb;
+}
+
+.admin-content {
+    padding: 35px;
+}
+
+.dashboard-welcome h2 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.dashboard-welcome p {
+    color: #aaa;
+}
+
+.dashboard-card {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+}
+
+.dashboard-card h6 {
+    color: #aaa;
+    margin-bottom: 18px;
+}
+
+.dashboard-card h2 {
+    color: #ff6b00;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.dashboard-card p {
+    color: #888;
+    margin-bottom: 0;
+}
+
+.dashboard-card .status-active {
+    color: #28a745;
+}
+
+/* =================================
+   PROGRAM DETAILS
+================================= */
+
+.program-details-section {
+    padding: 100px 0;
+    min-height: 80vh;
+    background: #101010;
+}
+
+.program-details-image {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 1px solid #333;
+}
+
+.program-details-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.program-details-section .section-title {
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.program-details-description {
+    color: #aaa;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.program-details-price {
+    color: #ff6b00;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+/* =================================
+   ADMIN LIGHT MODE
+================================= */
+
+html[data-admin-theme="light"] .admin-layout {
+    background: #f4f5f7;
+    color: #222;
+}
+
+/* Main Layout */
+
+html[data-admin-theme="light"] .admin-sidebar {
+    background: #fff;
+    border-right: 1px solid #ddd;
+}
+
+html[data-admin-theme="light"] .admin-main {
+    background: #f4f5f7;
+}
+
+html[data-admin-theme="light"] .admin-header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .admin-header span {
+    color: #666;
+}
+
+html[data-admin-theme="light"] .admin-content {
+    background: #f4f5f7;
+}
+
+/* Sidebar Links */
+
+html[data-admin-theme="light"] .admin-nav-link {
+    color: #555;
+}
+
+html[data-admin-theme="light"] .admin-nav-link:hover {
+    background: #f1f1f1;
+    color: #ff6b00;
+}
+
+/* Dashboard Cards */
+
+html[data-admin-theme="light"] .dashboard-card,
+html[data-admin-theme="light"] .admin-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .dashboard-card h6,
+html[data-admin-theme="light"] .dashboard-card p,
+html[data-admin-theme="light"] .dashboard-welcome p {
+    color: #666;
+}
+
+html[data-admin-theme="light"] .dashboard-welcome h2,
+html[data-admin-theme="light"] .admin-card h4,
+html[data-admin-theme="light"] .admin-card h6 {
+    color: #222;
+}
+
+/* Forms */
+
+html[data-admin-theme="light"] .admin-layout .form-control,
+html[data-admin-theme="light"] .admin-layout .form-select {
+    background-color: #fff;
+    color: #222;
+    border-color: #ccc;
+}
+
+html[data-admin-theme="light"] .admin-layout .form-control::placeholder {
+    color: #999;
+}
+
+html[data-admin-theme="light"] .admin-layout .form-label {
+    color: #333;
+}
+
+html[data-admin-theme="light"] .admin-layout .form-control:focus,
+html[data-admin-theme="light"] .admin-layout .form-select:focus {
+    border-color: #ff6b00;
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 0, 0.15);
+}
+
+/* Tables */
+
+html[data-admin-theme="light"] .admin-layout .table {
+    --bs-table-bg: #fff;
+    --bs-table-color: #222;
+    --bs-table-border-color: #ddd;
+    --bs-table-hover-bg: #f1f1f1;
+    --bs-table-hover-color: #222;
+}
+
+/* Text */
+
+html[data-admin-theme="light"] .admin-layout .text-muted {
+    color: #777 !important;
+}
+
+/* Login Card */
+
+html[data-admin-theme="light"] .admin-layout .login-card {
+    background: #fff;
+    border-color: #ddd;
+}
+
+html[data-admin-theme="light"] .admin-layout .login-card h2,
+html[data-admin-theme="light"] .admin-layout .login-card h4 {
+    color: #222;
+}
+
+html[data-admin-theme="light"] .admin-layout .login-card .form-label {
+    color: #333;
+}
+
+html[data-admin-theme="light"] .admin-layout .login-card .form-control {
+    background: #fff;
+    color: #222;
+    border-color: #ccc;
+}
+
+/* =================================
+   PUBLIC WEBSITE LIGHT MODE
+================================= */
+
+html[data-admin-theme="light"] body.site-layout {
+    background: #f4f5f7;
+    color: #222;
+}
+
+/* Navbar */
+
+html[data-admin-theme="light"] .site-layout .navbar {
+    background: #fff;
+}
+
+html[data-admin-theme="light"] .site-layout .navbar-brand,
+html[data-admin-theme="light"] .site-layout .nav-link {
+    color: #222 !important;
+}
+
+html[data-admin-theme="light"] .site-layout .navbar-toggler {
+    border-color: #ff6b00;
+}
+
+/* Hero */
+
+html[data-admin-theme="light"] .site-layout .hero {
+    background: #f4f5f7;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .hero h1 {
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .hero-text {
+    color: #666;
+}
+
+html[data-admin-theme="light"] .site-layout .btn-outline-light {
+    color: #222;
+    border-color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .btn-outline-light:hover {
+    background: #222;
+    color: #fff;
+}
+
+/* About */
+
+html[data-admin-theme="light"] .site-layout .about-section {
+    background: #fff;
+}
+
+html[data-admin-theme="light"] .site-layout .about-text {
+    color: #666;
+}
+
+html[data-admin-theme="light"] .site-layout .about-label {
+    color: #222;
+}
+
+/* Programs */
+
+html[data-admin-theme="light"] .site-layout .programs-section {
+    background: #f4f5f7;
+}
+
+html[data-admin-theme="light"] .site-layout .program-card {
+    background: #fff;
+    border-color: #ddd;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .program-content p,
+html[data-admin-theme="light"] .site-layout .programs-description {
+    color: #666;
+}
+
+/* Videos */
+
+html[data-admin-theme="light"] .site-layout .videos-section {
+    background: #fff;
+}
+
+html[data-admin-theme="light"] .site-layout .video-card {
+    background: #f4f5f7;
+    border-color: #ddd;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .video-content p,
+html[data-admin-theme="light"] .site-layout .videos-description {
+    color: #666;
+}
+
+/* Why Choose Me */
+
+html[data-admin-theme="light"] .site-layout .why-section {
+    background: #f4f5f7;
+}
+
+html[data-admin-theme="light"] .site-layout .why-card {
+    background: #fff;
+    border-color: #ddd;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .why-card p,
+html[data-admin-theme="light"] .site-layout .why-description {
+    color: #666;
+}
+
+/* Contact */
+
+html[data-admin-theme="light"] .site-layout .contact-section {
+    background: #fff;
+}
+
+html[data-admin-theme="light"] .site-layout .contact-description {
+    color: #666;
+}
+
+/* Footer */
+
+html[data-admin-theme="light"] .site-layout .footer {
+    background: #f4f5f7;
+    border-color: #ddd;
+}
+
+html[data-admin-theme="light"] .site-layout .footer-logo {
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .footer-description,
+html[data-admin-theme="light"] .site-layout .footer-links a {
+    color: #666;
+}
+
+html[data-admin-theme="light"] .site-layout .footer-bottom {
+    border-color: #ddd;
+}
+
+/* Program Details */
+
+html[data-admin-theme="light"] .site-layout .program-details-section {
+    background: #f4f5f7;
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .program-details-section .section-title {
+    color: #222;
+}
+
+html[data-admin-theme="light"] .site-layout .program-details-description {
+    color: #666;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        text-align: center;
+        padding: 70px 0;
+    }
+
+    .hero-text {
+        margin: 0 auto 25px;
+    }
+
+    .hero-image {
+        margin: 40px auto 0;
+        max-width: 550px;
+        height: 400px;
+    }
+
+    .about-image-wrapper {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .programs-section,
+    .videos-section,
+    .why-section,
+    .contact-section {
+        padding: 75px 0;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .about-image {
+        height: 350px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .program-details-section {
+        padding: 60px 0;
+    }
+
+    .program-details-image {
+        height: 300px;
+    }
+
+    .program-details-description {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .navbar {
+        padding: 15px 0;
+    }
+
+    .navbar-brand {
+        font-size: 23px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        height: 320px;
+        margin-top: 35px;
+    }
+
+    .hero .btn {
+        margin: 5px 3px;
+        padding: 11px 16px;
+        font-size: 13px;
+    }
+
+    .about-image {
+        height: 320px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .section-subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .programs-section,
+    .videos-section,
+    .why-section,
+    .contact-section {
+        padding: 60px 0;
+    }
+
+    .program-card img,
+    .video-thumbnail {
+        height: 220px;
+    }
+
+    .program-content,
+    .video-content {
+        padding: 20px;
+    }
+
+    .program-content p,
+    .video-content p {
+        min-height: auto;
+    }
+
+    .why-card {
+        padding: 30px 22px;
+    }
+
+    .contact-description {
+        font-size: 15px;
+    }
+
+    .contact-btn {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+
+    .footer {
+        padding-top: 45px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+
+    .footer-description {
+        font-size: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
