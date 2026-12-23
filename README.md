@@ -100,3 +100,30 @@ GitHub: "zaom-mslmany" (https://github.com/zaom-mslmany)
 ---
 
 FITCOACH – A Laravel-based fitness coaching website.
+
+
+Screenshots
+
+Home Page
+
+"Home Page" (screenshots/home_page.jpeg)
+
+Training Programs
+
+"Training Programs" (screenshots/training_programs.jpeg)
+
+Admin Dashboard
+
+"Admin Dashboard" (screenshots/dashboard_view.jpeg)
+
+Programs Management
+
+"Programs Management" (screenshots/program_management.jpeg)
+
+Sittigns Page
+
+"Sittigns Page" (screenshots/settings_page.jpeg)
+
+Contact Section
+
+"Contact Section" (screenshots/contact-footer.jpeg)
